@@ -1,0 +1,68 @@
+{
+  "LinearRegression": {
+    "model_file": "saved_models\\LinearRegression__20251115_022727.joblib",
+    "metrics": {
+      "MAE": 0.24490115819905653,
+      "MSE": 0.10529112834611588,
+      "RMSE": 0.3244859447589616,
+      "R2": 0.4610949786448397
+    },
+    "trained_at": "20251115_022727",
+    "problem_type": "regression"
+  },
+  "Ridge": {
+    "model_file": "saved_models\\Ridge__20251115_022727.joblib",
+    "metrics": {
+      "MAE": 0.24371147942760707,
+      "MSE": 0.10568456807142795,
+      "RMSE": 0.3250916302697256,
+      "R2": 0.45908126061463417
+    },
+    "trained_at": "20251115_022727",
+    "problem_type": "regression"
+  },
+  "RandomForestRegressor": {
+    "model_file": "saved_models\\RandomForestRegressor__20251115_022730.joblib",
+    "metrics": {
+      "MAE": 0.09453750000000277,
+      "MSE": 0.034879708049999986,
+      "RMSE": 0.18676109886697492,
+      "R2": 0.8214773636981316
+    },
+    "trained_at": "20251115_022730",
+    "problem_type": "regression"
+  },
+  "GradientBoostingRegressor": {
+    "model_file": "saved_models\\GradientBoostingRegressor__20251115_022734.joblib",
+    "metrics": {
+      "MAE": 0.1191070926545893,
+      "MSE": 0.042989031433612344,
+      "RMSE": 0.20733796428443188,
+      "R2": 0.7799719191287104
+    },
+    "trained_at": "20251115_022734",
+    "problem_type": "regression"
+  },
+  "KNeighborsRegressor": {
+    "model_file": "saved_models\\KNeighborsRegressor__20251115_022737.joblib",
+    "metrics": {
+      "MAE": 0.2849100000000001,
+      "MSE": 0.13975362000000008,
+      "RMSE": 0.3738363545724253,
+      "R2": 0.28470775502578927
+    },
+    "trained_at": "20251115_022737",
+    "problem_type": "regression"
+  },
+  "SVR": {
+    "model_file": "saved_models\\SVR__20251115_022739.joblib",
+    "metrics": {
+      "MAE": 0.1796764446257777,
+      "MSE": 0.06736450820533156,
+      "RMSE": 0.2595467360714281,
+      "R2": 0.6552124352429995
+    },
+    "trained_at": "20251115_022739",
+    "problem_type": "regression"
+  }
+}
